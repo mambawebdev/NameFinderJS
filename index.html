@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Random Picker</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- MAIN VIEW -->
+  <div id="main-view">
+    <div class="header">
+      <h1>RANDOM PICKER</h1>
+      <p>Add names, spin, and let fate decide</p>
+    </div>
+
+    <!-- Input card -->
+    <div class="card">
+      <label for="name-input">Add Names</label>
+      <textarea id="name-input" rows="4" placeholder="Enter names (separated by commas or new lines)..."></textarea>
+      <button class="btn-add" id="btn-add">Add to List</button>
+    </div>
+
+    <!-- Names list -->
+    <div class="card" id="names-section">
+      <p class="names-section-title" id="names-count">Current Names (0)</p>
+      <div class="names-list" id="names-list"></div>
+    </div>
+
+    <!-- Spin button -->
+    <div id="spin-section">
+      <button class="btn-spin" id="btn-spin">🎲 PICK RANDOM NAME</button>
+    </div>
+
+    <!-- Result -->
+    <div id="result-section">
+      <div class="result-box">
+        <p class="result-label" id="result-label">Winner</p>
+        <p class="result-name" id="result-name"></p>
+        <button class="btn-again" id="btn-again" style="display:none">Pick Again</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- FULLSCREEN VIEW -->
+  <div id="fullscreen-view">
+    <h1 class="fs-title">NAME PICKER</h1>
+    <div class="fs-card">
+      <p class="fs-label" id="fs-label">Picking...</p>
+      <p class="fs-name" id="fs-name"></p>
+      <button class="btn-again" id="fs-btn-again" style="display:none">Pick Again</button>
+    </div>
+  </div>
+  <script defer src="script.js"></script>
+</body>
+</html>
